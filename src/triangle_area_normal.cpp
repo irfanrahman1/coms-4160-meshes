@@ -8,6 +8,10 @@ Eigen::RowVector3d triangle_area_normal(
 {
   ////////////////////////////////////////////////////////////////////////////
   // Replace with your code:
+    Eigen::RowVector3d e1 = b - a;
+    Eigen::RowVector3d e2 = c - a;
+    Eigen::RowVector3d n = e1.cross(e2);
+    return n / 2.0;
   ////////////////////////////////////////////////////////////////////////////
   return Eigen::RowVector3d(0,0,0);
 }
